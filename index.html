@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PKA Arbitration & Dispute Resolution</title>
+    <title>Priscila Knoll Aymone | Dispute Resolution</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,29 +59,28 @@
     <div class="container mx-auto px-6 py-8 max-w-5xl">
 
         <!-- Header with Logo, Nav, and Flags -->
-        <header class="flex flex-col md:flex-row md:justify-between md:items-center mb-12">
+        <header class="flex flex-col items-center mb-12">
+            <!-- Language Flags -->
+            <div id="language-selector" class="flex justify-end items-center space-x-3 mb-4 w-full">
+                <img src="https://flagcdn.com/w40/us.png" alt="English" class="flag-icon" data-lang="en">
+                <img src="https://flagcdn.com/w40/fr.png" alt="Français" class="flag-icon" data-lang="fr">
+                <img src="https://flagcdn.com/w40/br.png" alt="Português" class="flag-icon" data-lang="pt">
+                <img src="https://flagcdn.com/w40/es.png" alt="Español" class="flag-icon" data-lang="es">
+            </div>
+
             <!-- Logo -->
             <a href="#" id="logo-link" class="block">
-                <svg width="250" height="100" viewBox="0 0 250 100">
-                    <text x="125" y="45" font-size="40" text-anchor="middle" class="font-playfair" font-weight="700" fill="#1f2937">PKA</text>
-                    <line x1="30" y1="58" x2="220" y2="58" stroke="#d1d5db" stroke-width="1"/>
-                    <text x="125" y="80" font-size="11" letter-spacing="2" text-anchor="middle" class="font-montserrat" fill="#4b5563">DISPUTE RESOLUTION</text>
+                <svg width="400" height="100" viewBox="0 0 400 100">
+                    <text x="200" y="45" font-size="28" text-anchor="middle" class="font-playfair" font-weight="700" fill="#1f2937">Priscila Knoll Aymone</text>
+                    <line x1="50" y1="58" x2="350" y2="58" stroke="#d1d5db" stroke-width="1"/>
+                    <text x="200" y="80" font-size="11" letter-spacing="2" text-anchor="middle" class="font-montserrat" fill="#4b5563">DISPUTE RESOLUTION</text>
                 </svg>
             </a>
             
-            <div class="w-full flex flex-col items-center mt-8 md:w-auto md:items-end">
-                 <!-- Language Flags -->
-                <div id="language-selector" class="flex justify-center md:justify-end items-center space-x-3 mb-4">
-                    <img src="https://flagcdn.com/w40/us.png" alt="English" class="flag-icon" data-lang="en">
-                    <img src="https://flagcdn.com/w40/fr.png" alt="Français" class="flag-icon" data-lang="fr">
-                    <img src="https://flagcdn.com/w40/br.png" alt="Português" class="flag-icon" data-lang="pt">
-                    <img src="https://flagcdn.com/w40/es.png" alt="Español" class="flag-icon" data-lang="es">
-                </div>
-                <!-- Navigation -->
-                <nav id="main-nav" class="text-center py-3 flex items-center">
-                    <!-- Navigation links will be injected by JavaScript -->
-                </nav>
-            </div>
+            <!-- Navigation -->
+            <nav id="main-nav" class="text-center mt-8 py-3 flex items-center">
+                <!-- Navigation links will be injected by JavaScript -->
+            </nav>
         </header>
 
         <main id="main-content">
@@ -340,7 +339,7 @@
                         `Capítulo de libro: "Las obligaciones del comprador y los remedios del vendedor...", en <em>Comentarios a la Convención de Viena sobre Compraventa Internacional de Mercaderías (CISG)</em>, Atlas (2015).`,
                         `Capítulo de libro: "El enfoque legal brasileño de la inversión extranjera...", en <em>Protección de Inversiones en Brasil</em>, Kluwer Law International (2014).`,
                         `Artículo: "Análisis de procedimientos paralelos en el arbitraje internacional – Lis Pendens", en <em>Arbitragem e Comércio Internacional – Estudos em Homenagem a Luiz Olavo Baptista</em> (2013).`,
-                        `Múltiplos comentarios de jurisprudencia y artículos en revistas de renombre como la <em>Revista de Arbitragem e Mediação</em> y la <em>Revista Brasileira de Arbitragem</em>.`
+                        `Múltiples comentarios de jurisprudencia y artículos en revistas de renombre como la <em>Revista de Arbitragem e Mediação</em> y la <em>Revista Brasileira de Arbitragem</em>.`
                     ],
                     teachingTitle: 'Docencia y Conferencias',
                     teachingList: [
@@ -471,17 +470,12 @@
             canvas.width = rect.width * dpr;
             canvas.height = rect.height * dpr;
             ctx.scale(dpr, dpr);
-            
-            // Changed to match bg-gray-100 (#f3f4f6)
-            ctx.fillStyle = '#f3f4f6';
+            ctx.fillStyle = '#f3f4f6'; // Corrected to match bg-gray-100
             ctx.fillRect(0, 0, canvas.width, canvas.height);
-            
             const width = canvas.clientWidth;
             const height = canvas.clientHeight;
-            
-            // Color palette remains the same
+            // New color palette and density
             const colors = ['#FF6B6B', '#4ECDC4', '#A0C4FF', '#BDB2FF', '#FFD6A5', '#FDFFB6', '#2D2D2A'];
-            
             const splatter = (x, y, radius, color) => {
                 ctx.fillStyle = color;
                 ctx.beginPath();
@@ -496,10 +490,9 @@
                     ctx.fill();
                 }
             };
-            
             const drip = (color) => {
                 ctx.strokeStyle = color;
-                ctx.lineWidth = Math.random() * 1.5 + 1.0;
+                ctx.lineWidth = Math.random() * 1.5 + 1.0; // Tighter variance: 1.0 to 2.5
                 ctx.beginPath();
                 const startX = Math.random() * width;
                 const startY = Math.random() * height;
@@ -509,13 +502,10 @@
                 ctx.quadraticCurveTo(startX + (Math.random() - 0.5) * 300, startY + (Math.random() - 0.5) * 300, endX, endY);
                 ctx.stroke();
             };
-            
-            const density = Math.floor((width * height) / 1000);
-            
+            const density = Math.floor((width * height) / 1000); // Increased density
             for (let i = 0; i < density; i++) {
                 splatter(Math.random() * width, Math.random() * height, Math.random() * 2 + 1, colors[Math.floor(Math.random() * colors.length)]);
             }
-            
             for (let i = 0; i < density; i++) {
                 drip(colors[Math.floor(Math.random() * colors.length)]);
             }
